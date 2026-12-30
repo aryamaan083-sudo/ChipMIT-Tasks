@@ -20,5 +20,7 @@ In my initial attempt, I created an XNOR gate instead of an XOR gate using NAND 
 
 | 1 | 1 | 0 |
 
-<img width="917" height="630" alt="xor gate using nand gate" src="https://github.com/user-attachments/assets/3f60fc0e-b984-451a-b3cf-282a393def4e" />
+## Initial Implementation
+<img width="917" height="630" alt="xor gate using nand gate" src="https://github.com/user-attachments/assets/4e941377-ad17-420f-89a1-8624194862b2" />
+
 
