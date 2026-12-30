@@ -7,8 +7,12 @@ A half adder is a combinational logic circuit that adds two binary bits and prod
 ## Half Adder Truth Table
 
 | A | B | Sum (S) | Carry (C) |
+
 | 0 | 0 |    0    |     0     |
+
 | 0 | 1 |    1    |     0     |
+
 | 1 | 0 |    1    |     0     |
+
 | 1 | 1 |    0    |     1     |
 
