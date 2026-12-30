@@ -2,13 +2,11 @@
 
 ## Solution
 module top_module( output one );
-    assign one = 1;
-endmodule
-
-module top_module( output one );
 
 // Insert your code here
     assign one = 1;
 
 endmodule
+
+
 <img width="847" height="228" alt="image" src="https://github.com/user-attachments/assets/ea408754-ca38-4576-b73d-becda043d22b" />
