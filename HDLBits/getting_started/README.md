@@ -10,3 +10,11 @@ endmodule
 
 
 <img width="847" height="228" alt="image" src="https://github.com/user-attachments/assets/ea408754-ca38-4576-b73d-becda043d22b" />
+
+# Module Decleration
+module top_module(output zero);
+
+## Problem Statement
+Build a circuit with no inputs and one output that outputs a constant 0
+
+## Solution
