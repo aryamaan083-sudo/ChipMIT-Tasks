@@ -9,15 +9,11 @@ In my initial attempt, I created an XNOR gate instead of an XOR gate using NAND 
 
 ## Truth Table
 
-
 | A | B | Y |
-
+|---|---|---|
 | 0 | 0 | 0 |
-
 | 0 | 1 | 1 |
-
 | 1 | 0 | 1 |
-
 | 1 | 1 | 0 |
 
 ## Initial Implementation
