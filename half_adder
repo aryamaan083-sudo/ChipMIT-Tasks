@@ -1,1 +1,2 @@
-
+# Implementation of a half adder
+A half adder is a combatnational logic circuit that adds two binary bits anf gives two output a carr and a sum. It does not accept a carry from the previous stage
