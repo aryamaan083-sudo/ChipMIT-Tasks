@@ -27,5 +27,6 @@ module top_module(output zero);
 
 endmodule
 
-<img width="733" height="315" alt="image" src="https://github.com/user-attachments/assets/5982dfaa-2e5a-4154-afcf-ecefaeff205e" />
+<img width="672" height="222" alt="image" src="https://github.com/user-attachments/assets/4d05bfbe-e733-4ca9-afd7-e884e72dd47e" />
+
 
